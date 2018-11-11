@@ -37,3 +37,10 @@ Before writing any code, you will need the following things:
 * [SQL Server Management Studio](https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017), which allows you to connect to a SQL server database
 * [Git](https://git-scm.com/downloads) source control
 
+## Get To Know Chatter!
+
+We'll start off with a few mockups of what you'll end up building.
+
+When users first come to Chatter! they are greeted with a login form:
+
+

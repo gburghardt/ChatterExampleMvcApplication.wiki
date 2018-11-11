@@ -43,4 +43,12 @@ We'll start off with a few mockups of what you'll end up building.
 
 When users first come to Chatter! they are greeted with a login form:
 
+![Mockup of the home page of Chatter!](https://raw.githubusercontent.com/gburghardt/ChatterExampleMvcApplication/master/mockups/Home.png)
 
+Clicking "Sign up now!" takes you to the registration form:
+
+![Mockup of the registration page on Chatter!](https://raw.githubusercontent.com/gburghardt/ChatterExampleMvcApplication/master/mockups/Register.png)
+
+And finally, after logging in or signing up, you can chit-chat with other users:
+
+![Mockup of the chat screen in Chatter!](https://raw.githubusercontent.com/gburghardt/ChatterExampleMvcApplication/master/mockups/Chats.png)

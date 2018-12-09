@@ -37,3 +37,9 @@ It goes kind of like this. A user does something. A Controller responds to the e
 The MVC design pattern did not originate with the Web. This pattern originated in natively compiled and installed applications, like Microsoft Word or Google Chrome (think: download an installer, and double-click on it). Controllers handled events like the user clicking a button, or typing text into a text field. Since the thing the user interacts with in a web application is in the web browser, web applications do not respond to user events. They respond to HTTP requests sent by the web browser (often as a result of a user event, like clicking a button). An HTTP request is a stand-in for user events in an MVC web application, so these are handled by *Controllers*.
 
 What exactly constitutes a controller, model or view depends on the application framework being used. An application framework is basically a bunch of classes that are already written which take care of the monotonous, generic stuff you have to do on every web page, so you as the code author can focus on solving your customer's specific problem. The application framework we will use to build Chatter is [ASP.NET MVC](https://www.asp.net/mvc). This is Microsoft's implementation of the Model-View-Controller pattern for web applications.
+
+Ok, enough yapping. Time for some code.
+
+---
+
+Next Up: Getting the initial source code for Chatter

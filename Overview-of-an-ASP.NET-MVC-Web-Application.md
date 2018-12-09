@@ -42,4 +42,4 @@ Ok, enough yapping. Time for some code.
 
 ---
 
-Next Up: Getting the initial source code for Chatter
+Next Up: Cloning The Source Code For Chatter

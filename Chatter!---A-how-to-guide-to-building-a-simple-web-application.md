@@ -51,8 +51,8 @@ Clicking "Sign up now!" takes you to the registration form:
 
 And finally, after logging in or signing up, you can chit-chat with other users:
 
+![Mockup of the chat screen in Chatter!](https://raw.githubusercontent.com/gburghardt/ChatterExampleMvcApplication/master/mockups/Chats.png)
+
 ---
 
-**Next Up: Overview of an ASP.NET MVC Web Application
-
-![Mockup of the chat screen in Chatter!](https://raw.githubusercontent.com/gburghardt/ChatterExampleMvcApplication/master/mockups/Chats.png)
+**Next Up &raquo; [Overview of an ASP.NET MVC Web Application](https://github.com/gburghardt/ChatterExampleMvcApplication/wiki/Overview-of-an-ASP.NET-MVC-Web-Application)**

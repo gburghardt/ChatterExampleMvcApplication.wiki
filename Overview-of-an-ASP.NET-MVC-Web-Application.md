@@ -42,4 +42,4 @@ Ok, enough yapping. Time for some code.
 
 ---
 
-Next Up: Cloning The Source Code For Chatter
+**Next Up &raquo; [Cloning The Source Code For Chatter](https://github.com/gburghardt/ChatterExampleMvcApplication/wiki/Cloning-The-Source-Code-For-Chatter)**

@@ -1,3 +1,7 @@
+**Previously &laquo; [Chatter! A how to guide to building a simple web application](https://github.com/gburghardt/ChatterExampleMvcApplication/wiki/Chatter!---A-how-to-guide-to-building-a-simple-web-application)**
+
+---
+
 This is an outline of what an ASP.NET MVC web application entails, mixed in with some points about web applications in general.
 
 There are a number of kinds of "logic" in a web application. They include:
